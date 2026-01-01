@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beverly Hills Matching Band</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <div class="logo">
+            <img src="/pictures/beverly logo.png" alt="Beverly Hills Matching Band Logo">
+            <span>Beverly Hills Marching Band</span>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            &#9776;
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#members">Band Members</a></li>
+            <li><a href="#performances">Performances</a></li>
+            <li><a href="#events">Schedule & Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Beverly Hills Marching  Band</h1>
+    <p>Delivering elegant, powerful, and unforgettable musical performances</p>
+    <a href="#events" class="btn">View Upcoming Events</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Beverly Hills Matching Band is a professional performance group specializing
+        in coordinated outfits, live band music, and cultural performances for
+        weddings, corporate events, and concerts.
+    </p>
+</section>
+
+<section id="members">
+    <h2>Band Members</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Sephrine Achesah</h3>
+            <p>Band Patron</p>
+        </div>
+        <div class="card">
+            <h3>Thomas Omondi</h3>
+            <p>Band Project Manager</p>
+        </div>
+        <div class="card">
+            <h3>Brian Ochieng</h3>
+            <p>Band Assistant Project Manager</p>
+        </div>
+        <div class="card">
+            <h3>Evans Otieno</h3>
+            <p>Band Director</p>
+        </div>
+    </div>
+</section>
+
+<section id="performances">
+    <h2>Performance Gallery</h2>
+    <div class="video-gallery">
+        <video controls>
+            <source src="/videos/activity 1.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="/videos/activity 2.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="/videos/activity 3.mp4" type="video/mp4">
+        </video>
+        
+    </div>
+</section>
+
+<section id="events">
+    <h2>Schedule & Events</h2>
+    <p>Click the button below to add our events to your Google Calendar:</p>
+    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Beverly+Hills+Matching+Band+Performance&dates=20260215T180000Z/20260215T200000Z&details=Join+us+for+a+special+performance&location=Nairobi&sf=true&output=xml" target="_blank" class="btn">Add to Google Calendar</a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Event</th>
+                <th>Location</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>15 Feb 2026</td>
+                <td>Wedding Performance</td>
+                <td>Nairobi</td>
+            </tr>
+            <tr>
+                <td>02 Mar 2026</td>
+                <td>Corporate Gala</td>
+                <td>Mombasa</td>
+            </tr>
+            <tr>
+                <td>20 Mar 2026</td>
+                <td>Live Concert</td>
+                <td>Kisumu</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact">
+    <h2>Contact & Booking</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <a href="https://wa.me/639988294539?text=Hello%20Beverly%20Hills%20Matching%20Band!%20I%20want%20to%20book%20a%20performance." target="_blank" class="btn whatsapp-btn">
+        📩 Book via WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Beverly Hills Matching Band. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
